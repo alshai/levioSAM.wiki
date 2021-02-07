@@ -6,7 +6,7 @@ Here we will list some examples where aligners can make mistakes aligning agains
 
 We will be using the personal genome of chr21 of NA12878 derived from the variants called by the 1000 Genomes project
 
-Required software: `bowtie2` (v2.3.5.1), `bcftools` (latest version, compiled from source) (v1.9 release is buggy)
+Required software: `bowtie2` (v2.3.5.1), `bcftools` (v1.11)
 
 1) Download variant data
 
