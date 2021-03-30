@@ -2,6 +2,6 @@ Welcome to the levioSAM wiki!
 
 # Table of Contents:
 
-- [Why even lift?](https://github.com/alshai/levioSAM/wiki/Why-even-lift%3F) - an example of why variant-aware alignment is useful
+- **[Why even lift?](https://github.com/alshai/levioSAM/wiki/Why-even-lift%3F)** - an example of why variant-aware alignment is useful
 
-- [Alignment with Variant Aware References](https://github.com/alshai/levioSAM/wiki/Alignment-with-variant-aware-reference-genomes) - how to incorporate variant-aware alignment into a workflow
+- **[Alignment with Variant Aware References](https://github.com/alshai/levioSAM/wiki/Alignment-with-variant-aware-reference-genomes)** - how to incorporate variant-aware alignment into a workflow
