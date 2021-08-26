@@ -22,4 +22,11 @@ Optional features are supported for the chain-map mode, too! These include:
 
 # Supported data types
 
-We tested the program for short read alignments from both Bowtie 2 and bwa-mem, and long read alignments from minimap2.
+We've tested the program for:
+
+- Short read alignments (Illumina single-end and paired-end) from Bowtie 2 and bwa-mem
+- Long read alignments (PacBio CLR) from minimap2
+
+# Performance
+
+In our benchmark, levioSAM is ~8x faster than CrossMap while levioSAM additionally updates CIGAR strings and mate information (for Illumina paired-end data) during lift-over.
