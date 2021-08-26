@@ -6,4 +6,4 @@ Welcome to the levioSAM wiki!
 
 - **[Alignment with Variant Aware References](https://github.com/alshai/levioSAM/wiki/Alignment-with-variant-aware-reference-genomes)** - how to incorporate variant-aware alignment into a workflow
 
-- **[Lift over using a chain map](https://github.com/alshai/levioSAM/wiki/Lift-over-using-a-chain-map)**
+- **[Lift over using a chain map](https://github.com/alshai/levioSAM/wiki/Lift-over-using-a-chain-map)** - instructions for using a chain file as the lift-over map
